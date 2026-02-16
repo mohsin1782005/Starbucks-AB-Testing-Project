@@ -1,0 +1,7 @@
+income_segment,offer_type,total_users,total_conversions,total_offers_sent,conversion_rate,avg_revenue_per_user
+High Income,bogo,690,2034,5192,0.3918,41.57
+High Income,discount,660,1815,4748,0.3823,35.58
+Low Income,bogo,1905,3526,13612,0.259,15.68
+Low Income,discount,1923,2944,12420,0.237,16.45
+Middle Income,bogo,1782,4715,13516,0.3488,24.74
+Middle Income,discount,1868,4483,13264,0.338,26.0
